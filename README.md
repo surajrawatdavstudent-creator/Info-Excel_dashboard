@@ -6,7 +6,7 @@ An Arduino Uno checks a keypad PIN and reads temperature, humidity and distance.
 
 ![Arduino Uno with the monitoring hardware](images/hardware_setup.jpg)
 
-[Walkthrough video](https://drive.google.com/file/d/1Qj_1bu2bIDUAIvxpoCSPEvIi8YaIgc9X/view?usp=drivesdk) · [Wiring close-up](images/hardware_closeup.jpg)
+[Project walkthrough](docs/project_walkthrough.md) · [Wiring close-up](images/hardware_closeup.jpg)
 
 ## Generate the dashboard from the sample data
 
@@ -18,6 +18,8 @@ python python/update_dashboard.py
 ```
 
 Open `dashboard/Smart_Security_Auto_Dashboard.xlsx`. The [included CSV](data/arduino_data.csv) contains **22 access events** (17 granted and 5 denied). The workbook has a data sheet, summary dashboard and chart data. This path can be reproduced without an Arduino. The last sample with sensor values records **27.3 °C**, **48.3% relative humidity**, and **7.8 cm**. The CSV preserves missing readings for denied attempts.
+
+![Sample CSV access events: 17 granted and 5 denied](docs/sample-access-summary.svg)
 
 ## Collect live readings
 

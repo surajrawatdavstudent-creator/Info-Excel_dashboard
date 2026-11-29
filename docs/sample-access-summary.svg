@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="212" viewBox="0 0 720 212" role="img" aria-labelledby="title description">
+<title id="title">Access events in the sample CSV</title><desc id="description">17 granted and 5 denied out of 22 recorded events.</desc>
+<rect width="720" height="212" rx="16" fill="#101d2e"/>
+<g font-family="system-ui, sans-serif">
+<text x="29" y="37" fill="#f5f8ff" font-size="23" font-weight="700">Access events in the sample CSV</text>
+<text x="29" y="60" fill="#a6e5dd" font-size="14">22 recorded events · each track represents the total</text>
+<text x="29" y="98" fill="#f5f8ff" font-size="15">Granted</text><rect x="117" y="79" width="485" height="26" rx="5" fill="#25374e"/><rect x="117" y="79" width="374.8" height="26" rx="5" fill="#50d9c2"/><text x="628" y="98" fill="#f5f8ff" font-size="16" font-weight="700">17</text>
+<text x="29" y="152" fill="#f5f8ff" font-size="15">Denied</text><rect x="117" y="133" width="485" height="26" rx="5" fill="#25374e"/><rect x="117" y="133" width="110.2" height="26" rx="5" fill="#f2b974"/><text x="628" y="152" fill="#f5f8ff" font-size="16" font-weight="700">5</text>
+</g>
+</svg>

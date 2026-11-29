@@ -1,7 +1,17 @@
-# Project Walkthrough Video
+# Project Walkthrough
 
-[Watch the project walkthrough on Google Drive](https://drive.google.com/file/d/1Qj_1bu2bIDUAIvxpoCSPEvIi8YaIgc9X/view?usp=drivesdk)
+## See the dashboard without hardware
 
-The file is linked externally because a copy of the video has not been added to this repository. Viewers may need access permission from the Drive owner.
+1. Open the [sample CSV](../data/arduino_data.csv). It contains 17 granted and five denied events.
+2. Install [the Python dependencies](../requirements.txt) and run `python python/update_dashboard.py` from the repository root.
+3. Open `dashboard/Smart_Security_Auto_Dashboard.xlsx`. In Excel, compare the totals on the Dashboard sheet with the CSV.
+4. Check a denied row in the Data sheet. Its temperature, humidity and distance cells are empty.
 
-The walkthrough should be checked for public-viewing permissions before presenting this repository to reviewers. A good demonstration should show the hardware, accepted and rejected PIN attempts, Python serial output, saved CSV rows, and the refreshed Excel dashboard.
+## Follow a live record
+
+1. Use the [pinout](pinout.md) and [software setup](software_setup.md) to connect the Arduino and start the logger.
+2. Submit a wrong PIN. The logger writes a denied row without sensor values.
+3. Submit the demo PIN. The Arduino sends an accepted event and the sensor messages. Python writes them as a CSV row and rebuilds the workbook.
+4. Refresh the opened workbook to see new records. The [workbook guide](../dashboard/README.md) explains its sheets.
+
+See the [system flow](project-flow.svg) and [hardware photos](../images/README.md).
