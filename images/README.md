@@ -1,9 +1,6 @@
-# Project Evidence
+# Hardware photos
 
-The following real project photos/screenshots are already committed in this folder:
+- [Full setup](hardware_setup.jpg) shows the Arduino, breadboard, keypad and sensors.
+- [Wiring close-up](hardware_closeup.jpg) shows the Arduino connections.
 
-| File | What it shows |
-|---|---|
-| [`hardware_setup.jpg`](hardware_setup.jpg) | Overall Arduino, breadboard, keypad and sensor setup |
-| [`hardware_closeup.jpg`](hardware_closeup.jpg) | Arduino board and close-up of the wiring |
-| [`python_terminal.jpg`](python_terminal.jpg) | Python output showing sensor values and data/dashboard updates |
+The [sample CSV](../data/arduino_data.csv) supplies the data for the [reproducible workbook](../dashboard/README.md).
