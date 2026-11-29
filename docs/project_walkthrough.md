@@ -12,6 +12,6 @@
 1. Use the [pinout](pinout.md) and [software setup](software_setup.md) to connect the Arduino and start the logger.
 2. Submit a wrong PIN. The logger writes a denied row without sensor values.
 3. Submit the demo PIN. The Arduino sends an accepted event and the sensor messages. Python writes them as a CSV row and rebuilds the workbook.
-4. Refresh the opened workbook to see new records. The [workbook guide](../dashboard/README.md) explains its sheets.
+4. Keep the workbook closed while logging. After the logger reports that it updated the dashboard, stop the logger and open the workbook. The [workbook guide](../dashboard/README.md) explains its sheets.
 
 See the [system flow](project-flow.svg) and [hardware photos](../images/README.md).
