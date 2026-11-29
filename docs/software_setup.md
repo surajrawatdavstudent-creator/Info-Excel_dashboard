@@ -15,7 +15,7 @@ The current `requirements.txt` includes:
 
 ## Arduino IDE
 
-Install the Arduino libraries required by `arduino/Smart_Security_System.ino`:
+Install the Arduino libraries required by `arduino/Smart_Security_System/Smart_Security_System.ino`:
 
 - `Keypad`
 - `DHT sensor library`

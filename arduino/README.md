@@ -12,7 +12,7 @@ It handles:
 - Buzzer feedback
 - Serial messages for the Python data logger
 
-The current Arduino code is `Smart_Security_System.ino`.
+The current Arduino code is [Smart_Security_System.ino](Smart_Security_System/Smart_Security_System.ino).
 
 ## Current security settings
 
